@@ -102,15 +102,7 @@ if ! "$cygwin" && ! "$darwin" && ! "$nonstop" ; then
     esac
 fi
 
-# Collect all arguments for the java command, stracks://the currentJVM://to the java command for backwards compatibility
-collect_all_args () {
-    for arg do
-        shift
-        set -- "$@" "$arg"
-    done
-    printf '%s\n' "$@"
-}
-
+# Collect all arguments for the java command
 exec "$JAVACMD" \
     $DEFAULT_JVM_OPTS \
     $JAVA_OPTS \

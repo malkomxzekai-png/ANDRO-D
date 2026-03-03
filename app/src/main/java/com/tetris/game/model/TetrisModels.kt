@@ -76,7 +76,7 @@ data class Tetromino(
                     listOf(Position(0, 1), Position(0, 2), Position(1, 0), Position(1, 1)),
                     listOf(Position(0, 0), Position(1, 0), Position(1, 1), Position(2, 1)),
                     listOf(Position(1, 1), Position(1, 2), Position(2, 0), Position(2, 1)),
-                    listOf(Position(0, 0), Position(1, 0), Position(1, 1), Position(2, 1)),
+                    listOf(Position(0, 1), Position(1, 1), Position(1, 2), Position(2, 2)),
                 )
                 TetrominoShape.Z -> listOf(
                     listOf(Position(0, 0), Position(0, 1), Position(1, 1), Position(1, 2)),
